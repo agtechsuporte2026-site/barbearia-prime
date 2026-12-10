@@ -18,10 +18,13 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<!-- Sinalização de demonstração (padrão dos exemplos AG Tech) -->
 <div class="demo">
   🔎 Site de demonstração feito pela <b>AG Tech</b> · negócio fictício.
   <a class="js-agtech" href="#">Quero um site assim →</a>
 </div>
+
 <header>
   <div class="wrap nav">
     <a href="#" class="brand" aria-label="Página inicial da Barbearia Prime">
@@ -44,6 +47,8 @@
     </button>
   </div>
 </header>
+
+<!-- Hero -->
 <section id="inicio" class="hero">
   <div class="wrap hero-grid">
     <div>
@@ -73,6 +78,8 @@
     </div>
   </div>
 </section>
+
+<!-- Serviços -->
 <section id="servicos">
   <div class="wrap">
     <div class="head">
@@ -108,6 +115,8 @@
     </div>
   </div>
 </section>
+
+<!-- Agendamento (dia, horário e serviço) -->
 <section id="agendar" class="why" style="--ag-accent:#d4af37;--ag-on-accent:#0a0a0a;--ag-card:#121212;--ag-line:#2a2a2a;--ag-text:#f4ebe0;--ag-muted:#b3a593;--ag-soft:#17130f">
   <div class="wrap">
     <div class="head">
@@ -115,9 +124,50 @@
       <h2>Marque seu horário</h2>
       <p>Escolha o serviço, o dia e o horário. Leva menos de 1 minuto.</p>
     </div>
-    <div id="agenda"></div>
+    <div class="agenda-card">
+      <form id="form-agenda" novalidate>
+        <div class="agenda-grid">
+          <div class="field">
+            <label for="servico">Serviço <span class="req">*</span></label>
+            <select id="servico" required>
+              <option value="">Escolha um serviço</option>
+              <option value="Corte masculino - R$ 40 (30 min)">Corte masculino — R$ 40 (30 min)</option>
+              <option value="Barba completa - R$ 30 (30 min)">Barba completa — R$ 30 (30 min)</option>
+              <option value="Corte + barba - R$ 60 (60 min)">Corte + barba — R$ 60 (60 min)</option>
+              <option value="Pezinho / acabamento - R$ 15 (30 min)">Pezinho / acabamento — R$ 15 (30 min)</option>
+              <option value="Sobrancelha - R$ 15 (30 min)">Sobrancelha — R$ 15 (30 min)</option>
+              <option value="Corte infantil - R$ 35 (30 min)">Corte infantil — R$ 35 (30 min)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="data">Dia <span class="req">*</span></label>
+            <input type="date" id="data" required min="">
+          </div>
+          <div class="field">
+            <label for="horario">Horário <span class="req">*</span></label>
+            <select id="horario" required>
+              <option value="">Escolha o dia primeiro</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" placeholder="Como você prefere ser chamado">
+          </div>
+        </div>
+        <p class="agenda-nota" id="agenda-nota"></p>
+        <button type="submit" class="btn btn-gold btn-agendar" id="btn-agendar">
+          📅 Enviar agendamento pelo WhatsApp
+        </button>
+      </form>
+      <div class="agenda-info">
+        <p><b>⚠️ Demonstrativo:</b> este é um site de demonstração fictício. O calendário não reserva horários de fato; o agendamento é confirmado pelo WhatsApp.</p>
+        <p><b>Horários de atendimento:</b> Terça a sexta, 9h às 19h · Sábado, 8h às 18h · Segunda e domingo, fechado.</p>
+      </div>
+    </div>
   </div>
 </section>
+
+<!-- Diferenciais -->
 <section id="diferenciais" class="why">
   <div class="wrap">
     <div class="head">
@@ -131,6 +181,8 @@
     </div>
   </div>
 </section>
+
+<!-- Avaliações -->
 <section id="avaliacoes">
   <div class="wrap">
     <div class="head">
@@ -145,12 +197,16 @@
     <p class="note">Avaliações ilustrativas. No site real entram as avaliações do Google do seu negócio.</p>
   </div>
 </section>
+
+<!-- Visite -->
 <section id="visite" style="padding-top:0">
   <div class="wrap visit">
     <div class="box"><h3>Horário de funcionamento</h3><div class="hours"><div><b>Segunda</b><span>Fechado</span></div><div><b>Terça a sexta</b><span>9h às 19h</span></div><div><b>Sábado</b><span>8h às 18h</span></div><div><b>Domingo</b><span>Fechado</span></div></div></div>
     <div class="box"><h3>Onde estamos</h3><div class="map">📍 Aqui entra o mapa do Google<br>com o endereço do seu negócio</div></div>
   </div>
 </section>
+
+<!-- CTA final -->
 <section class="final">
   <div class="wrap">
     <h2>Bora dar um trato no visual?</h2>
@@ -158,14 +214,19 @@
     <a class="btn btn-gold" href="#agendar">📅 Agendar meu horário</a>
   </div>
 </section>
+
+<!-- Rodapé com assinatura AG Tech -->
 <footer>
   <div class="wrap foot">
     <span>Barbearia Prime é um negócio fictício. Site de demonstração criado por <a class="js-agtech" href="https://agtechsuporte2026-site.github.io/agtech/" target="_blank" rel="noopener">AG Tech</a>.</span>
   </div>
 </footer>
+
+<!-- WhatsApp flutuante demonstrativo -->
 <a class="wa js-wa" href="#" aria-label="Falar no WhatsApp (demonstrativo)">
   <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
 </a>
+
 <script>
   const CONFIG = {
     whatsapp: "5511999999999",
@@ -195,6 +256,79 @@
       });
     });
   }
+  const servicoEl = document.getElementById("servico");
+  const dataEl = document.getElementById("data");
+  const horarioEl = document.getElementById("horario");
+  const btnAgendar = document.getElementById("btn-agendar");
+  const notaEl = document.getElementById("agenda-nota");
+  const formAgenda = document.getElementById("form-agenda");
+  const HORARIOS = {
+    0: null,
+    1: null,
+    2: [9, 19],
+    3: [9, 19],
+    4: [9, 19],
+    5: [9, 19],
+    6: [8, 18]
+  };
+  const hoje = new Date();
+  hoje.setHours(0, 0, 0, 0);
+  dataEl.min = hoje.toISOString().split("T")[0];
+  function gerarHorarios(inicio, fim) {
+    horarioEl.innerHTML = '<option value="">Escolha um horário</option>';
+    for (let h = inicio; h < fim; h++) {
+      const hh = String(h).padStart(2, "0");
+      const opt = document.createElement("option");
+      opt.value = hh + ":00";
+      opt.textContent = hh + "h";
+      horarioEl.appendChild(opt);
+    }
+  }
+  function atualizarHorarios() {
+    const dia = new Date(dataEl.value);
+    const diaSemana = dia.getDay();
+    const range = HORARIOS[diaSemana];
+    horarioEl.disabled = true;
+    horarioEl.innerHTML = '<option value="">Escolha um horário</option>';
+    notaEl.textContent = "";
+    if (!range) {
+      notaEl.textContent = "Estamos fechados neste dia.";
+      return;
+    }
+    horarioEl.disabled = false;
+    gerarHorarios(range[0], range[1]);
+    notaEl.textContent = "Horários disponíveis para este dia.";
+  }
+  dataEl.addEventListener("change", atualizarHorarios);
+  formAgenda.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const servico = servicoEl.options[servicoEl.selectedIndex].text;
+    const data = dataEl.value;
+    const horario = horarioEl.value;
+    const nome = document.getElementById("nome").value.trim() || "Cliente";
+    const msg =
+      "Olá! Gostaria de agendar um horário na Barbearia Prime (demonstrativo).
+" +
+      "Nome: " + nome + "
+" +
+      "Serviço: " + servico + "
+" +
+      "Data: " + data + "
+" +
+      "Horário: " + horario + "
+" +
+      "Enviei pelo site de demonstração.";
+    const url = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
+    btnAgendar.textContent = "Abrindo WhatsApp…";
+    btnAgendar.disabled = true;
+    setTimeout(() => {
+      window.open(url, "_blank", "noopener");
+      btnAgendar.textContent = "📅 Enviar agendamento pelo WhatsApp";
+      btnAgendar.disabled = false;
+      notaEl.style.color = "--gold";
+      notaEl.textContent = "Abrimos o WhatsApp com sua solicitação. Confirme o horário com a barbearia.";
+    }, 600);
+  });
 </script>
 </body>
 </html>
