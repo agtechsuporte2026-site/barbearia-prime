@@ -258,7 +258,9 @@
     }
   }
   function atualizarHorarios(){
-    const dia=new Date(dataEl.value); const ds=dia.getDay(); const range=HORARIOS[ds];
+    const partes = dataEl.value.split("-").map(Number);
+    const dia = new Date(partes[0], partes[1]-1, partes[2]);
+    const ds=dia.getDay(); const range=HORARIOS[ds];
     horarioEl.disabled=true; horarioEl.innerHTML='<option value="">Escolha um horário</option>'; notaEl.textContent="";
     if(!range){notaEl.textContent="Estamos fechados neste dia.";return;}
     horarioEl.disabled=false; gerarHorarios(range[0],range[1]); notaEl.textContent="Horários disponíveis para este dia.";
