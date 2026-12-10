@@ -1,8 +1,3 @@
-/* =============================
-   Barbearia Prime - Estilos
-   Padrão AG Tech · Identidade preto, dourado e branco
-   ============================= */
-
 :root{
   --bg:#0a0a0a;
   --bg2:#121212;
@@ -12,7 +7,6 @@
   --muted:#b3a593;
   --gold:#d4af37;
   --gold2:#f0c878;
-  --radius:20px;
 }
 
 *{
@@ -24,34 +18,17 @@ html{
   scroll-behavior:smooth;
 }
 body{
-  font-family:"DM Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font-family:"DM Sans",system-ui,sans-serif;
   background:var(--bg);
   color:var(--text);
   line-height:1.6;
   overflow-x:hidden;
-  -webkit-font-smoothing:antialiased;
 }
-a{
-  color:inherit;
-  text-decoration:none;
-}
-img,svg{
-  display:block;
-}
-.wrap{
-  width:min(1100px,100% - 32px);
-  margin-inline:auto;
-}
-.gold{
-  color:var(--gold);
-}
-.kicker{
-  color:var(--gold);
-  letter-spacing:.3em;
-  font-size:13px;
-  font-weight:700;
-  text-transform:uppercase;
-}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,100% - 32px);margin-inline:auto}
+.gold{color:var(--gold)}
+.kicker{color:var(--gold);letter-spacing:.3em;font-size:13px;font-weight:700;text-transform:uppercase}
+
 .demo{
   background:linear-gradient(90deg,#1d4ed8,#22d3ee);
   color:#fff;
@@ -60,522 +37,111 @@ img,svg{
   padding:8px 16px;
   font-weight:500;
 }
-.demo a{
-  font-weight:700;
-  text-decoration:underline;
-  margin-left:6px;
-}
-header{
-  position:sticky;
-  top:0;
-  z-index:50;
-  background:rgba(10,10,10,.85);
-  backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line);
-}
-.nav{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  height:68px;
-}
-.brand{
-  font-family:"Bebas Neue";
-  font-size:30px;
-  letter-spacing:.06em;
-  display:flex;
-  align-items:center;
-  gap:10px;
-  color:var(--text);
-}
-.brand .mark{
-  width:34px;
-  height:34px;
-  border-radius:50%;
-  border:2px solid var(--gold);
-  display:grid;
-  place-items:center;
-  font-style:normal;
-  color:var(--gold);
-  font-size:18px;
-  font-weight:700;
-}
-.menu{
-  display:flex;
-  gap:26px;
-  color:var(--muted);
-  font-size:15px;
-}
-.menu a:hover{
-  color:var(--gold2);
-}
-.btn{
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  padding:14px 24px;
-  border-radius:999px;
-  font-weight:700;
-  font-size:15px;
-  transition:transform .15s;
-  cursor:pointer;
-  border:0;
-}
-.btn:hover{
-  transform:translateY(-2px);
-}
-.btn-gold{
-  background:linear-gradient(135deg,var(--gold),var(--gold2));
-  color:#0a0a0a;
-}
-.btn-line{
-  border:1px solid var(--line);
-  color:var(--text);
-}
-.nav-toggle{
-  display:none;
-  flex-direction:column;
-  gap:5px;
-  background:none;
-  border:none;
-  cursor:pointer;
-  padding:6px;
-}
-.nav-toggle .bar{
-  width:24px;
-  height:2.5px;
-  background:var(--text);
-  border-radius:2px;
-  transition:all .3s;
-}
+.demo a{font-weight:700;text-decoration:underline;margin-left:6px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(15,13,11,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:68px}
+.brand{font-family:"Bebas Neue";font-size:30px;letter-spacing:.06em;display:flex;align-items:center;gap:10px;color:var(--text)}
+.brand .mark{width:34px;height:34px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-style:normal;color:var(--gold);font-size:18px;font-weight:700}
+.menu{display:flex;gap:26px;color:var(--muted);font-size:15px}
+.menu a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s;cursor:pointer;border:0}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#0a0a0a}
+.btn-line{border:1px solid var(--line);color:var(--text)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px}
+.nav-toggle .bar{width:24px;height:2.5px;background:var(--text);border-radius:2px;transition:all .3s}
 @media(max-width:760px){
-  .menu{
-    position:fixed;
-    inset:68px 0 0 0;
-    background:var(--bg);
-    border-bottom:1px solid var(--line);
-    flex-direction:column;
-    gap:0;
-    padding:24px;
-    align-items:stretch;
-    display:none;
-    box-shadow:0 20px 40px -20px rgba(0,0,0,.6);
-  }
-  .menu.abrir{
-    display:flex;
-  }
-  .menu a{
-    display:block;
-    padding:14px 0;
-    color:var(--text);
-    border-bottom:1px solid var(--line);
-    text-align:center;
-  }
-  .nav-toggle{
-    display:flex;
-  }
+  .menu{position:fixed;inset:68px 0 0 0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:24px;align-items:stretch;display:none;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+  .menu.abrir{display:flex}
+  .menu a{display:block;padding:14px 0;color:var(--text);border-bottom:1px solid var(--line);text-align:center}
+  .nav-toggle{display:flex}
 }
-.hero{
-  position:relative;
-  padding:90px 0 100px;
-  overflow:hidden;
-}
-.hero::before{
-  content:"";
-  position:absolute;
-  right:-180px;
-  top:-120px;
-  width:620px;
-  height:620px;
-  border-radius:50%;
-  background:radial-gradient(circle,rgba(212,175,55,.22),transparent 65%);
-  pointer-events:none;
-}
-.hero-grid{
-  display:grid;
-  grid-template-columns:1.1fr .9fr;
-  gap:50px;
-  align-items:center;
-  position:relative;
-}
-h1{
-  font-family:"Bebas Neue";
-  font-size:clamp(58px,9vw,112px);
-  line-height:.92;
-  letter-spacing:.01em;
-  margin:16px 0 20px;
-}
-h1 span{
-  color:var(--gold2);
-}
-.lead{
-  color:var(--muted);
-  font-size:18px;
-  max-width:480px;
-}
-.cta{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-top:30px;
-}
-.stats{
-  display:flex;
-  gap:34px;
-  margin-top:40px;
-}
-.stats b{
-  font-family:"Bebas Neue";
-  font-size:40px;
-  color:var(--gold2);
-  display:block;
-  line-height:1;
-}
-.stats span{
-  color:var(--muted);
-  font-size:13px;
-}
-.art{
-  aspect-ratio:4/5;
-  border-radius:28px;
-  background:linear-gradient(160deg,#2a2017,#120e0a);
-  border:1px solid var(--line);
-  position:relative;
-  overflow:hidden;
-  display:grid;
-  place-items:center;
-}
-.art svg{
-  width:62%;
-  opacity:.95;
-}
-.art .badge{
-  position:absolute;
-  left:20px;
-  bottom:20px;
-  background:rgba(10,10,10,.85);
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:12px 16px;
-  font-size:14px;
-}
-.art .badge b{
-  color:var(--gold2);
-}
+
+.hero{position:relative;padding:90px 0 100px;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-180px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.22),transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative}
+h1{font-family:"Bebas Neue";font-size:clamp(58px,9vw,112px);line-height:.92;letter-spacing:.01em;margin:16px 0 20px}
+h1 span{color:var(--gold2)}
+.lead{color:var(--muted);font-size:18px;max-width:480px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.stats{display:flex;gap:34px;margin-top:40px}
+.stats b{font-family:"Bebas Neue";font-size:40px;color:var(--gold2);display:block;line-height:1}
+.stats span{color:var(--muted);font-size:13px}
+.art{aspect-ratio:4/5;border-radius:28px;background:linear-gradient(160deg,#2a2017,#120e0a);border:1px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:center}
+.art svg{width:62%;opacity:.95}
+.art .badge{position:absolute;left:20px;bottom:20px;background:rgba(15,13,11,.85);border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-size:14px}
+.art .badge b{color:var(--gold2)}
 @media(max-width:860px){
-  .hero-grid{
-    grid-template-columns:1fr;
-  }
-  .art{
-    max-width:420px;
-    justify-self:center;
-  }
+  .hero-grid{grid-template-columns:1fr}
+  .art{max-width:420px}
 }
-section{
-  padding:90px 0;
+
+section{padding:90px 0}
+.head{text-align:center;max-width:620px;margin:0 auto 46px}
+h2{font-family:"Bebas Neue";font-size:clamp(40px,6vw,64px);letter-spacing:.02em;line-height:1;margin-top:10px}
+.head p{color:var(--muted);margin-top:12px}
+
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.svc{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.svc b{font-size:18px;display:block}
+.svc span{color:var(--muted);font-size:14px}
+.svc .price{font-family:"Bebas Neue";font-size:32px;color:var(--gold2);white-space:nowrap}
+@media(max-width:700px){.services{grid-template-columns:1fr}}
+
+.why{background:var(--bg2);border-block:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why-grid div{padding:28px;border-radius:20px;border:1px solid var(--line);background:var(--card)}
+.why-grid i{font-style:normal;font-size:30px}
+.why-grid b{display:block;font-size:19px;margin:10px 0 6px}
+.why-grid p{color:var(--muted);font-size:15px}
+@media(max-width:800px){.why-grid{grid-template-columns:1fr}}
+
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.rv .st{color:var(--gold2);letter-spacing:3px}
+.rv p{margin:12px 0;color:#e7dccf}
+.rv span{color:var(--muted);font-size:14px}
+.note{text-align:center;color:var(--muted);font-size:13px;margin-top:16px}
+@media(max-width:800px){.reviews{grid-template-columns:1fr}}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.box h3{font-family:"Bebas Neue";font-size:34px;letter-spacing:.03em;margin-bottom:14px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line)}
+.hours div:last-child{border:0}
+.hours span{color:var(--muted)}
+.map{min-height:260px;border-radius:16px;background:repeating-linear-gradient(45deg,#1a1510 0 18px,#1e1913 18px 36px);display:grid;place-items:center;color:var(--muted);text-align:center;padding:20px;margin-top:6px}
+@media(max-width:800px){.visit{grid-template-columns:1fr}}
+
+.final{text-align:center;padding:90px 0;background:radial-gradient(ellipse at center,rgba(212,175,55,.18),transparent 70%)}
+
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px;text-align:center}
+footer a{color:var(--gold2)}
+
+.wa{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(37,211,102,.7);z-index:30;transition:transform .15s}
+.wa:hover{transform:scale(1.08)}
+.wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2s infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+
+.agenda-card{max-width:720px;margin:0 auto 40px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px 28px}
+.agenda-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1 / -1}
+label{font-size:14px;font-weight:600;color:var(--text)}
+.req{color:var(--gold)}
+select,input[type="date"],input[type="text"]{
+  width:100%;background:#0d0d0d;border:1px solid var(--line);border-radius:10px;color:var(--text);
+  padding:10px 14px;font-family:inherit;font-size:15px;transition:border-color .2s
 }
-.head{
-  text-align:center;
-  max-width:620px;
-  margin:0 auto 46px;
-}
-h2{
-  font-family:"Bebas Neue";
-  font-size:clamp(40px,6vw,64px);
-  letter-spacing:.02em;
-  line-height:1;
-  margin-top:10px;
-}
-.head p{
-  color:var(--muted);
-  margin-top:12px;
-}
-.services{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:16px;
-}
-.svc{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:16px;
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:18px;
-  padding:22px 24px;
-}
-.svc b{
-  font-size:18px;
-  display:block;
-}
-.svc span{
-  color:var(--muted);
-  font-size:14px;
-}
-.svc .price{
-  font-family:"Bebas Neue";
-  font-size:32px;
-  color:var(--gold2);
-  white-space:nowrap;
-}
+select:focus,input[type="date"]:focus,input[type="text"]:focus{outline:none;border-color:var(--gold)}
+select[disabled]{opacity:.55;cursor:not-allowed}
+.btn-agendar{width:100%;justify-content:center;font-size:16px;padding:16px 24px}
+.btn-agendar:disabled{opacity:.7;cursor:not-allowed;transform:none}
+.agenda-nota{margin-top:10px;font-size:14px;color:var(--muted);min-height:20px}
+.agenda-info{margin-top:22px;padding:18px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;font-size:14px;color:var(--muted)}
+.agenda-info b{color:var(--text)}
 @media(max-width:700px){
-  .services{
-    grid-template-columns:1fr;
-  }
-}
-.why{
-  background:var(--bg2);
-  border-block:1px solid var(--line);
-}
-.why-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
-.why-grid div{
-  padding:28px;
-  border-radius:20px;
-  border:1px solid var(--line);
-  background:var(--card);
-}
-.why-grid i{
-  font-style:normal;
-  font-size:30px;
-}
-.why-grid b{
-  display:block;
-  font-size:19px;
-  margin:10px 0 6px;
-}
-.why-grid p{
-  color:var(--muted);
-  font-size:15px;
-}
-@media(max-width:800px){
-  .why-grid{
-    grid-template-columns:1fr;
-  }
-}
-.reviews{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
-.rv{
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:20px;
-  padding:26px;
-}
-.rv .st{
-  color:var(--gold2);
-  letter-spacing:3px;
-}
-.rv p{
-  margin:12px 0;
-  color:#e7dccf;
-}
-.rv span{
-  color:var(--muted);
-  font-size:14px;
-}
-.note{
-  text-align:center;
-  color:var(--muted);
-  font-size:13px;
-  margin-top:16px;
-}
-@media(max-width:800px){
-  .reviews{
-    grid-template-columns:1fr;
-  }
-}
-.visit{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px;
-}
-.box{
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:22px;
-  padding:30px;
-}
-.box h3{
-  font-family:"Bebas Neue";
-  font-size:34px;
-  letter-spacing:.03em;
-  margin-bottom:14px;
-}
-.hours div{
-  display:flex;
-  justify-content:space-between;
-  padding:10px 0;
-  border-bottom:1px dashed var(--line);
-}
-.hours div:last-child{
-  border:0;
-}
-.hours span{
-  color:var(--muted);
-}
-.map{
-  min-height:260px;
-  border-radius:16px;
-  background:repeating-linear-gradient(45deg,#1a1510 0 18px,#1e1913 18px 36px);
-  display:grid;
-  place-items:center;
-  color:var(--muted);
-  text-align:center;
-  padding:20px;
-  margin-top:6px;
-}
-@media(max-width:800px){
-  .visit{
-    grid-template-columns:1fr;
-  }
-}
-.final{
-  text-align:center;
-  padding:90px 0;
-  background:radial-gradient(ellipse at center,rgba(212,175,55,.18),transparent 70%);
-}
-footer{
-  border-top:1px solid var(--line);
-  padding:30px 0;
-  color:var(--muted);
-  font-size:14px;
-  text-align:center;
-}
-footer a{
-  color:var(--gold2);
-}
-.wa{
-  position:fixed;
-  right:18px;
-  bottom:18px;
-  width:58px;
-  height:58px;
-  border-radius:50%;
-  background:#25d366;
-  display:grid;
-  place-items:center;
-  box-shadow:0 10px 30px -8px rgba(37,211,102,.7);
-  z-index:60;
-  transition:transform .15s;
-}
-.wa:hover{
-  transform:scale(1.08);
-}
-.wa::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  border-radius:50%;
-  border:2px solid #25d366;
-  animation:pulse 2s infinite;
-}
-@keyframes pulse{
-  0%{transform:scale(1);opacity:.8}
-  100%{transform:scale(1.5);opacity:0}
-}
-@media(prefers-reduced-motion:reduce){
-  .wa::after{animation:none}
-  *{transition:none!important}
-}
-.agenda-card{
-  max-width:720px;
-  margin:0 auto 40px;
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:24px;
-  padding:34px 28px;
-}
-.agenda-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:16px;
-  margin-bottom:18px;
-}
-.field{
-  display:flex;
-  flex-direction:column;
-  gap:8px;
-}
-.field.full{
-  grid-column:1 / -1;
-}
-label{
-  font-size:14px;
-  font-weight:600;
-  color:var(--text);
-}
-.req{
-  color:var(--gold);
-}
-select,
-input[type="date"],
-input[type="text"]{
-  width:100%;
-  background:#0d0d0d;
-  border:1px solid var(--line);
-  border-radius:10px;
-  color:var(--text);
-  padding:10px 14px;
-  font-family:inherit;
-  font-size:15px;
-  transition:border-color .2s;
-}
-select:focus,
-input[type="date"]:focus,
-input[type="text"]:focus{
-  outline:none;
-  border-color:var(--gold);
-}
-select[disabled]{
-  opacity:.55;
-  cursor:not-allowed;
-}
-.btn-agendar{
-  width:100%;
-  justify-content:center;
-  font-size:16px;
-  padding:16px 24px;
-}
-.btn-agendar:disabled{
-  opacity:.7;
-  cursor:not-allowed;
-  transform:none;
-}
-.agenda-nota{
-  margin-top:10px;
-  font-size:14px;
-  color:var(--muted);
-  min-height:20px;
-}
-.agenda-info{
-  margin-top:22px;
-  padding:18px;
-  background:var(--bg2);
-  border:1px solid var(--line);
-  border-radius:16px;
-  font-size:14px;
-  color:var(--muted);
-}
-.agenda-info b{
-  color:var(--text);
-}
-@media(max-width:700px){
-  .agenda-grid{
-    grid-template-columns:1fr;
-  }
-  .agenda-card{
-    padding:24px 18px;
-  }
-}
-@media(max-width:480px){
-  .wrap{
-    width:min(1100px,100% - 20px);
-  }
+  .agenda-grid{grid-template-columns:1fr}
+  .agenda-card{padding:24px 18px}
 }
